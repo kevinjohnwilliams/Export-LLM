@@ -1,0 +1,10 @@
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+huggingface_hub
+pdfplumber
+pandas
+python-docx
+openpyxl
